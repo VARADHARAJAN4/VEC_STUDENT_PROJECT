@@ -1,0 +1,41 @@
+ body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 10px;
+  }
+
+  header, nav, section, aside, footer {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    box-shadow: 0px 0px 5px #ccc;
+  }
+
+  /* Layout */
+  .container {
+    display: flex;
+    gap: 10px;
+  }
+
+  nav {
+    flex: 1;
+    background: #eaf3ff;
+  }
+
+  section {
+    flex: 2;
+    background: #fff8e6;
+  }
+
+  aside {
+    flex: 1;
+    background: #e9ffe6;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 14px;
+    background: #f1f1f1;
+  }
